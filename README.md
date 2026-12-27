@@ -14,7 +14,10 @@
 - 🧠 My work spans LLM orchestration, tool-using agents, workflow automation, and human-in-the-loop decision systems.
 - 🛠️ I work with **Python, FastAPI, LangChain, LangGraph, AWS Bedrock, and Pinecone**.
 - 🌱 I'm continuously exploring production AI architecture, evaluation, fairness, and multi-agent systems.
-- 🎯 I care about making AI solutions **useful, explainable, and dependable** in real-world workflows.
+
+## 👩‍💻 GitHub Stats
+
+- 🎯Check my Github ![Stats](https://github-stats-extended.vercel.app/api?username=krati5&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented) 
 
 ## 🧰 Tech Stack
 
